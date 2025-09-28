@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Portfolio · HTML/CSS/JS</title>
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <a class="sr-only" href="#home">Skip to content</a>
+
+    <nav class="nav" aria-label="Primary" id="navbar">
+      <div class="container nav-inner">
+        <div class="brand">Dev<span>Folio</span></div>
+        <div style="display:flex; align-items:center; gap:1rem;">
+         
+          <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+            <i class="bi bi-list"></i>
+            <span>Menu</span>
+          </button>
+        </div>
+        <ul id="menu" class="menu">
+          <li><a href="#home" class="nav-link active"><i class="bi bi-house"></i> Home</a></li>
+          <li><a href="#about" class="nav-link"><i class="bi bi-person"></i> About Me</a></li>
+          <li><a href="#projects" class="nav-link"><i class="bi bi-folder"></i> Projects</a></li>
+          <li><a href="#skills" class="nav-link"><i class="bi bi-gear"></i> Skills</a></li>
+          <li><a href="#contact" class="nav-link"><i class="bi bi-envelope"></i> Contact</a></li>
+           <!-- <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle dark/light theme">
+            <i class="bi bi-moon-stars"></i>
+          </button> -->
+        </ul>
+
+        
+      </div>
+    </nav>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Home / Hero -->
+    <header id="home" class="hero">
+      <div class="card reveal">
+        <h1 class="title">I'm <span class="typing-text">Dishan</span></h1>
+        <p class="lead">
+          A <strong>Full‑Stack Developer</strong> crafting responsive, accessible web apps.
+          I enjoy building fast UIs, robust APIs, and delightful product experiences.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="#projects" aria-label="View Projects">
+            <i class="bi bi-folder"></i> View Projects
+          </a>
+          <a class="btn" href="#contact">
+            <i class="bi bi-envelope"></i> Contact
+          </a>
+        </div>
+      </div>
+      <a class="down" href="#projects" aria-label="Scroll down">
+        <i class="bi bi-chevron-down"></i>
+      </a>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">Who I am and how I work</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="avatar reveal" aria-hidden="true">
+          <i class="bi bi-person-circle" style="font-size:4rem; opacity:0.6;"></i>
+        </div>
+        <div class="reveal">
+          <p>
+            I'm a developer focused on building fast, reliable, and accessible interfaces.
+            I love turning ideas into products, collaborating with teams, and sweating the details
+            that make software feel polished.
+          </p>
+          <p class="notice">
+            Outside of work: hiking, photography, and learning something new every week.
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="#contact">
+              <i class="bi bi-envelope"></i> Get in touch
+            </a>
+            <a class="btn" href="#projects">
+              <i class="bi bi-folder"></i> See work
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Recent work and experiments</p>
+      </div>
+      <div class="grid">
+        <!-- Cards -->
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-graph-up" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>Analytics Dashboard</h3>
+            <p class="notice">Interactive charts, lazy loading, and keyboard navigation.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-filetype-html"></i> HTML</a>
+            <a class="badge" href="#"><i class="bi bi-filetype-css"></i> CSS</a>
+            <a class="badge" href="#"><i class="bi bi-filetype-js"></i> JS</a>
+            <a class="link" href="#"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-layout-text-window-reverse" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>Landing Page</h3>
+            <p class="notice">Mobile‑first hero, A11y‑friendly components.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-filetype-html"></i> HTML</a>
+            <a class="badge" href="#"><i class="bi bi-filetype-css"></i> CSS</a>
+            <a class="link" href="#"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-images" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>Image Gallery</h3>
+            <p class="notice">Masonry layout, modal viewer, and prefetching.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-grid"></i> CSS Grid</a>
+            <a class="badge" href="#"><i class="bi bi-filetype-js"></i> JS</a>
+            <a class="link" href="#"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-cloud-arrow-down" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>REST API Client</h3>
+            <p class="notice">Fetch wrapper, caching, and error states.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-filetype-js"></i> JS</a>
+            <a class="link" href="#"><i class="bi bi-github"></i> Repo</a>
+          </div>
+        </article>
+
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-palette" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>Portfolio Theme</h3>
+            <p class="notice">Theme tokens, dark mode focus ring.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-filetype-html"></i> HTML</a>
+            <a class="badge" href="#"><i class="bi bi-filetype-css"></i> CSS</a>
+            <a class="link" href="#"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+          </div>
+        </article>
+
+        <article class="card-item reveal">
+          <div class="thumb"><span><i class="bi bi-check2-square" style="font-size:2rem; opacity:0.6;"></i></span></div>
+          <div class="card-body">
+            <h3>Task Manager</h3>
+            <p class="notice">Drag‑and‑drop, localStorage sync.</p>
+          </div>
+          <div class="card-actions">
+            <a class="badge" href="#"><i class="bi bi-filetype-js"></i> JS</a>
+            <a class="link" href="#"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">A toolkit for building on the web</p>
+      </div>
+      <div class="chips reveal">
+        <span class="chip"><i class="bi bi-filetype-html"></i> HTML5</span>
+        <span class="chip"><i class="bi bi-filetype-css"></i> CSS3</span>
+        <span class="chip"><i class="bi bi-filetype-js"></i> JavaScript</span>
+        <span class="chip"><i class="bi bi-universal-access-circle"></i> Accessibility (A11y)</span>
+        <span class="chip"><i class="bi bi-phone"></i> Responsive Design</span>
+        <span class="chip"><i class="bi bi-speedometer2"></i> Performance</span>
+        <span class="chip"><i class="bi bi-git"></i> Git</span>
+        <span class="chip"><i class="bi bi-cloud"></i> REST</span>
+        <span class="chip"><i class="bi bi-stars"></i> Animations</span>
+      </div>
+    </section>
+
+    
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+      <div class="section-head reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Let's build something great</p>
+      </div>
+      <form id="contactForm" novalidate class="reveal" aria-labelledby="contactTitle">
+        <div class="form-row">
+          <div>
+            <label for="name"><i class="bi bi-person"></i> Name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div>
+            <label for="email"><i class="bi bi-envelope"></i> Email</label>
+            <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div>
+          <label for="message"><i class="bi bi-chat-text"></i> Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        
+        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        
+        <div class="cta-row">
+          <button class="btn primary" type="submit">
+            <i class="bi bi-send"></i> Send Message
+          </button>
+          <button class="btn" type="reset">
+            <i class="bi bi-arrow-clockwise"></i> Reset
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="container">
+        <i class="bi bi-heart-fill" style="color:var(--accent);"></i> 
+        © <span id="year"></span> Dishan Poojari · Built with HTML, CSS, and JS
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
